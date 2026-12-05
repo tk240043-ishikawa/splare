@@ -1,0 +1,5 @@
+const character = {
+    hero:{
+        name:
+    }
+}
